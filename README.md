@@ -3,6 +3,14 @@
 Base: [pipeboard-co/meta-ads-mcp](https://github.com/pipeboard-co/meta-ads-mcp) (vendored in `vendor/meta-ads-mcp`, BSL 1.1 → Apache 2.0 on 2029-01-01).
 Lets Claude create/manage Facebook & Instagram campaigns, creatives, budgets, targeting and insights (35 tools).
 
+## Components
+| Layer | Repo | Path | License |
+|---|---|---|---|
+| Ads management (campaigns, budgets, insights) | pipeboard-co/meta-ads-mcp | `vendor/meta-ads-mcp` | BSL 1.1 |
+| Creative generation + Meta publishing (ads created PAUSED) + Ad Library import | krusemediallc/arcads-claude-code | `vendor/arcads-claude-code` | MIT |
+
+Arcads needs a paid Arcads account/API key. Setup for it: `cd vendor/arcads-claude-code && ./scripts/setup.sh`.
+
 ## Setup
 1. `./setup.sh`
 2. Create a Meta app + token (ads_management, ads_read) → put in `.env`
